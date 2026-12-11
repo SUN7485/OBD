@@ -8,6 +8,6 @@
 
 **Right now.** No commits since 2 Jul ("fix backend/UI bugs, seed demo data"). An August chat listed three known bugs to fix, and Docker Desktop on his PC was a blocker. Paused (inferred).
 
-**His rules.** His 12 standing rules (approved 11 Dec 2026) live in his claude.ai memory, in /preferences.md. They apply here; this brief does not repeat them.
+**His rules.** His standing rules (17 as of 12 Dec 2026) live in his claude.ai memory, in /preferences.md. They apply here; this brief does not repeat them.
 
 **Keep this current.** If work restarts, update this brief first.
